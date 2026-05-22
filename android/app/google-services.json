@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346694725991",
+    "project_id": "pet-adoption-app-e6398",
+    "storage_bucket": "pet-adoption-app-e6398.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346694725991:android:d9aef3f43780a928833fc2",
+        "android_client_info": {
+          "package_name": "com.example.pet_adoption_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfyof-FEnbf3ife2LkAteiQf1BIGxOEnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
